@@ -6,3 +6,4 @@
 
 .DS_Store
 example/*_VERSION_*.docx
+.venv/
