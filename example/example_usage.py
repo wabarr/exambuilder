@@ -1,7 +1,9 @@
-## run this code from a python3 shell started from the root exambuilder directory
+## run this from the root exambuilder directory: python3 -m example.example_usage
+
+import os
 
 from exambuilder.Exam import Exam
 
-test = Exam(dir = "/Path/To/exambuilder/example/", examYAML = "Exam.yaml")
+test = Exam(dir=os.path.dirname(os.path.abspath(__file__)), examFile="Exam.md")
 
-test.make_versions("BaseFilenameForVersions", n=2, shuffle_answers=False)
+test.make_versions("BaseFilenameForVersions", n=2)

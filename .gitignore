@@ -3,3 +3,6 @@
 .idea/vcs.xml
 
 .idea/workspace.xml
+
+.DS_Store
+example/*_VERSION_*.docx
